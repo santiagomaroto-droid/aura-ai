@@ -24,7 +24,7 @@ Diseñada desde cero como una alternativa fundamental a los Transformers de Chat
 
 ---
 
-## 🔬 Principio Matemático (AURA-Matrix v2.1)
+## 🔬 Principio Matemático (AURA v2.1)
 
 En lugar de almacenar tokens pasados, AURA actualiza un tapiz matricial complejo continuo $S_t \in \mathbb{C}^{H \times K \times V}$:
 
